@@ -1,0 +1,18 @@
+{
+  "name": "whatsapp-bot-ai",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node bot-ai.js",
+    "dev": "node --watch bot-ai.js",
+    "test-ollama": "node test-ollama.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.5.0",
+    "pino": "^9.0.0",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "devDependencies": {
+    "node-fetch": "^3.3.2"
+  }
+}

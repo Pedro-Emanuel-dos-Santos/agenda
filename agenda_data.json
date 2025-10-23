@@ -1,0 +1,87 @@
+{
+  "users": {
+    "554891088825@s.whatsapp.net": {
+      "id": "554891088825@s.whatsapp.net",
+      "name": "",
+      "phone": "554891088825",
+      "created": "2025-10-16T13:58:56.832Z",
+      "preferences": {
+        "reminderTime": 15,
+        "timezone": "America/Sao_Paulo",
+        "language": "pt"
+      }
+    }
+  },
+  "appointments": {
+    "app_1760623136838_f5r5rcsfo": {
+      "id": "app_1760623136838_f5r5rcsfo",
+      "userId": "554891088825@s.whatsapp.net",
+      "title": "reunião",
+      "description": "reunião",
+      "date": "2025-10-16T23:00:00.000Z",
+      "duration": 60,
+      "participants": [],
+      "location": "",
+      "category": "geral",
+      "status": "agendado",
+      "created": "2025-10-16T13:58:56.838Z",
+      "reminders": []
+    },
+    "app_1760623187564_htobrnizl": {
+      "id": "app_1760623187564_htobrnizl",
+      "userId": "554891088825@s.whatsapp.net",
+      "title": "título do compromisso",
+      "description": "Mas como assim?",
+      "date": "2025-10-16T03:00:00.000Z",
+      "duration": 60,
+      "participants": [],
+      "location": "",
+      "category": "geral",
+      "status": "agendado",
+      "created": "2025-10-16T13:59:47.564Z",
+      "reminders": []
+    },
+    "app_1760624425377_9s89pe8oz": {
+      "id": "app_1760624425377_9s89pe8oz",
+      "userId": "554891088825@s.whatsapp.net",
+      "title": "reunião",
+      "description": "Reunião com um possível cliente",
+      "date": "2025-10-16T17:00:00.000Z",
+      "duration": 60,
+      "participants": [],
+      "location": "",
+      "category": "geral",
+      "status": "agendado",
+      "created": "2025-10-16T14:20:25.377Z",
+      "reminders": []
+    }
+  },
+  "reminders": {
+    "rem_1760623136840": {
+      "id": "rem_1760623136840",
+      "appointmentId": "app_1760623136838_f5r5rcsfo",
+      "userId": "554891088825@s.whatsapp.net",
+      "triggerTime": "2025-10-16T22:45:00.000Z",
+      "sent": false,
+      "created": "2025-10-16T13:58:56.840Z"
+    },
+    "rem_1760623187564": {
+      "id": "rem_1760623187564",
+      "appointmentId": "app_1760623187564_htobrnizl",
+      "userId": "554891088825@s.whatsapp.net",
+      "triggerTime": "2025-10-16T02:45:00.000Z",
+      "sent": true,
+      "created": "2025-10-16T13:59:47.564Z",
+      "sentAt": "2025-10-16T14:18:53.095Z"
+    },
+    "rem_1760624425377": {
+      "id": "rem_1760624425377",
+      "appointmentId": "app_1760624425377_9s89pe8oz",
+      "userId": "554891088825@s.whatsapp.net",
+      "triggerTime": "2025-10-16T16:45:00.000Z",
+      "sent": false,
+      "created": "2025-10-16T14:20:25.377Z"
+    }
+  },
+  "settings": {}
+}
